@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Page 1: Landing -->
+        <div id="page-1" class="page active">
+            <div class="card glass">
+                <h1 class="title">Welcome!</h1>
+                <button id="btn-enter" class="primary-btn pulse">Enter</button>
+            </div>
+        </div>
+
+        <!-- Page 2: Question -->
+        <div id="page-2" class="page hidden">
+            <div class="card glass">
+                <h2 class="question">Me Murkh Aahe</h2>
+                <div class="actions">
+                    <button id="btn-yes" class="primary-btn">Yes</button>
+                    <!-- Wrap No inside a container so we don't mess up layout, 
+                         or just let it break out to the body when escaping -->
+                    <button id="btn-no" class="secondary-btn">No</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Result -->
+        <div id="page-3" class="page hidden">
+            <div class="card glass result-card">
+                <h1 class="result-title">I Knew It! 😆</h1>
+                <p class="subtitle">Thanks for confirming!</p>
+                <button id="btn-replay" class="primary-btn mt-4">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas for confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
